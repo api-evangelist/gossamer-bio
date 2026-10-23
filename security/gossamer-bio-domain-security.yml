@@ -1,0 +1,16 @@
+generated: '2026-10-22'
+method: probed
+source: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts
+hosts:
+- host: gossamer.co
+  https: true
+  tls_version: TLSv1.3
+  cert_expires: Jan 12 19:46:02 2027 GMT
+  hsts: null
+domains:
+- domain: gossamer.co
+  dnssec: false
+  caa: []
+  spf: false
+  dmarc: true
+  dmarc_policy: none

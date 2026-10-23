@@ -1,25 +1,64 @@
 aid: gossamer-bio
+
 name: Gossamer Bio
+
+image: http://gossamer.co/cdn/shop/files/Hero.001.png?v=1762686496
+
 description: 'Gossamer Bio is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio;
   backed by nea) and added to the network as a stub for full-pipeline profiling.'
+
 url: https://raw.githubusercontent.com/api-evangelist/gossamer-bio/refs/heads/main/apis.yml
+
 x-type: company
+
 x-source: harvest:vc-portfolio
-x-tier: stub
-x-tier-reason: harvest
+
+x-tier: profiled
+x-tier-reason: enrichment pass 2026-10-22 (modular-v1; was harvest)
+
 specificationVersion: '0.20'
+
 created: '2026-10-22'
+
 modified: '2026-10-22'
+
 tags:
-- Company
-apis: []
+- Cannabis
+- Edibles
+- Beverages
+- Pre‑Rolls
+- Magazine
+- Lifestyle
+
 maintainers:
 - FN: Kin Lane
   email: kin@apievangelist.com
 - FN: APIs.json
   email: info@apis.io
-x-backed-by:
-- nea
+
 common:
+- type: LLMsTxt
+  url: llms/gossamer-bio-llms.txt
+- type: WellKnown
+  url: well-known/gossamer-bio-well-known.yml
+- type: Hosts
+  url: hosts/gossamer-bio-hosts.yml
+- type: Vendors
+  url: vendors/gossamer-bio-vendors.yml
+- type: Login
+  url: https://shop.gossamer.co/account/login
+- type: DomainSecurity
+  url: security/gossamer-bio-domain-security.yml
 - type: Website
   url: https://gossamer.co
+
+apis: []
+
+x-backed-by:
+- nea
+x-enrichment:
+  date: '2026-10-22'
+  status: enriched
+  artifacts_added: 13
+  pass: modular-v1
+  engine: identity=local,contract=local,surfaces=local,docs=local,regulatory=local
