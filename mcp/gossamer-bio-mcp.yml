@@ -1,9 +1,0 @@
-generated: '2026-10-22'
-method: derived
-source: []
-deployment:
-  mode: none
-  install: ""
-  package: ""
-  auth: unknown
-  verified: derived
